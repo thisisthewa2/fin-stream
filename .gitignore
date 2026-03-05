@@ -1,0 +1,61 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+*.egg
+.venv/
+venv/
+env/
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Terraform
+infra/.terraform/
+infra/*.tfstate
+infra/*.tfstate.backup
+infra/*.tfvars
+!infra/*.tfvars.example
+infra/.terraform.lock.hcl
+
+# Docker
+*.log
+
+# Java/Flink build artifacts
+processor/target/
+*.class
+*.jar
+
+# Node / React
+dashboard/node_modules/
+dashboard/build/
+dashboard/.next/
+
+# MinIO data
+minio-data/
+
+# Test coverage
+htmlcov/
+.coverage
+.pytest_cache/
+
+# Secrets
+*.pem
+*.key
+credentials.json
